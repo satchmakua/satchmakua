@@ -17,17 +17,6 @@ For 2 years I did that at Synopsys for a chip-design group. These days I'm build
 | [Manifold](https://github.com/satchmakua/manifold-cov) | Coverage-driven testing for AI agents. It caught smolagents retrying a dead tool until it burned its whole step budget. | `pip install manifold-cov` |
 | [Verderer](https://github.com/satchmakua/verderer) | A tamper-evident record of US government environmental web pages that anyone can check in their browser. | [see it live](https://verderer.satchelhamilton.com) |
 
-## And some for fun
-
-| Project | What it is |
-|---|---|
-| [Cambrian](https://github.com/satchmakua/Cambrian) | A 3D evolution toy. Breed a random alien across generations, then release it into a valley or onto a planet and watch what becomes of it. |
-| [Stemma](https://github.com/satchmakua/stemma) | A workbench for evolving made-up languages. Ask any word why it looks the way it does and get the answer rule by rule. |
-| [le-chat-cafe](https://github.com/satchmakua/le-chat-cafe) | An old-school chat room where everyone else is a local LLM persona. |
-| [Sooth](https://github.com/satchmakua/sooth) | A forecasting bot in the Metaculus bot tournaments that runs entirely on free models. |
-
-![Twelve generations in Cambrian's breeder](https://raw.githubusercontent.com/satchmakua/Cambrian/main/docs/img/breed.gif)
-
 **Contributing to:** [Bevy](https://github.com/bevyengine/bevy/pulls?q=is%3Apr+author%3Asatchmakua) · [Black](https://github.com/psf/black/pulls?q=is%3Apr+author%3Asatchmakua) · [EleutherAI lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness/pulls?q=is%3Apr+author%3Asatchmakua)
 
 [satchelhamilton.com](https://satchelhamilton.com) · [LinkedIn](https://www.linkedin.com/in/satchel-hamilton)
